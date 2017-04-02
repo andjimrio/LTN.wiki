@@ -12,3 +12,12 @@ sudo pip3 install psycopg2
 sudo pip3 install -r  requirements.txt
 
 sudo apt-get install postgresql postgresql-contrib
+
+sudo su - postgres
+psql
+CREATE DATABASE django_psql_db;
+CREATE USER django_psql WITH PASSWORD 'password';
+ALTER ROLE django_psql SET client_encoding TO 'utf8';
+ALTER ROLE django_psql SET default_transaction_isolation TO 'read committed';
+ALTER ROLE django_psql SET timezone TO 'UTC';
+GRANT ALL PRIVILEGES ON DATABASE django_psql_db TO django_psql;
