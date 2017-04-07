@@ -2,6 +2,7 @@ sudo apt-get dist-upgrade
 sudo apt-get install git
 sudo apt-get -y upgrade
 sudo apt-get install -y python3-pip
+alias python=python3
 
 sudo apt -y install python-pip
 sudo pip3 install -U setuptools
