@@ -4,6 +4,8 @@ Hacer siempre antes:
 
 `heroku run python manage.py migrate`
 
+`heroku pg:reset DATABASE_URL`
+
 
 ## Actualizar entradas RSS
 
